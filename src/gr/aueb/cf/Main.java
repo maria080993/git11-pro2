@@ -8,4 +8,8 @@ public class Main {
   int sum = 0;
   sum = a+b;
     }
+
+    public static int add (a+b_) {
+      return a+b;
+    }
 }
