@@ -3,6 +3,9 @@ package gr.aueb.cf;
 public class Main {
 
     public static void main(String[] args) {
-        sol
+  int a =5;
+  int b =5;
+  int sum = 0;
+  sum = a+b;
     }
 }
