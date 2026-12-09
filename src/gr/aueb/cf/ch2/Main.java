@@ -16,5 +16,9 @@ public class Main {
     public static int sub (int a, int b) {
       return a - b;
     }
+
+    public static int null(int a , int b ){
+    r3eturn a*b;
+    }
 }
 
