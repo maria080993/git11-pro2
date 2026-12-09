@@ -9,7 +9,7 @@ public class Main {
   sum = a+b;
     }
 
-    public static int add (a+b_) {
+    public static int add (int a,int b) {
       return a+b;
     }
 
