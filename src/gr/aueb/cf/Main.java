@@ -12,4 +12,8 @@ public class Main {
     public static int add (a+b_) {
       return a+b;
     }
+
+    public static int sub (int a, int b) {
+      return a - b;
+    }
 }
