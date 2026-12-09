@@ -18,7 +18,7 @@ public class Main {
     }
 
     public static int null(int a , int b ){
-    r3eturn a*b;
+    return a*b;
     }
 }
 
